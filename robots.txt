@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brdaranja06-lab.github.io/Projekat1/sitemap.xml
