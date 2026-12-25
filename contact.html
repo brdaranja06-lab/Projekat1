@@ -1,9 +1,19 @@
+<!DOCTYPE html>
 <html lang="sr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kontakt | Sushi Enter</title>
-<link rel="stylesheet" href="style.css">
+<title>Kontakt | Sushi Enter Promenada Novi Sad</title>
+<meta name="author" content="Anja Brdar">
+<meta name="description" content="Pronađite kontakt stranicu restorana Sushi Enter u Promenadi u Novom Sadu i pogledajte lokaciju na mapi.">
+<meta name="keywords" content="Sushi Enter kontakt, Promenada Novi Sad, sushi restoran">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:title" content="Kontakt | Sushi Enter Promenada Novi Sad">
+<meta property="og:description" content="Pronađite kontakt stranicu restorana Sushi Enter u Promenadi u Novom Sadu i pogledajte lokaciju na mapi.">
+<meta property="og:url" content="https://brdaranja06-lab.github.io/Projekat1/contact.html">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.min.css">
 </head>
 <body>
 <header>
@@ -13,25 +23,25 @@
 <label for="toggle" class="burger">☰</label>
 <ul class="menu">
 <li><a href="index.html">Početna</a></li>
-<li><a href="menu.html">Meni</a></li>
-<li><a href="contact.html">Kontakt</a></li>
+<li><a href="menu.html">Sushi meni</a></li>
+<li><a href="contact.html">Kontakt restorana</a></li>
 </ul>
 </nav>
 </header>
 <section class="contact">
-<h1>Kontakt</h1>
-<form>
-<input type="text" placeholder="Ime" required>
-<input type="email" placeholder="Email" required>
-<textarea placeholder="Poruka"></textarea>
+<h1>Kontakt Sushi Enter Novi Sad</h1>
+<form aria-label="Kontakt forma">
+<input type="text" name="ime" aria-label="Ime" placeholder="Ime" required>
+<input type="email" name="email" aria-label="Email" placeholder="Email" required>
+<textarea name="poruka" aria-label="Poruka" placeholder="Poruka"></textarea>
 <button type="submit">Pošalji</button>
 </form>
 <div class="map">
-<iframe src="https://www.google.com/maps?q=Promenada%20Novi%20Sad&output=embed"></iframe>
+<iframe title="Mapa Promenade u Novom Sadu" loading="lazy" src="https://www.google.com/maps?q=Promenada%20Novi%20Sad&output=embed"></iframe>
 </div>
 </section>
 <footer>
-<p>© Sushi Enter Promenada Novi Sad</p>
+<p>© 2025 Anja Brdar</p>
 </footer>
 </body>
 </html>
