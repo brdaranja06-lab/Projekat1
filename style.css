@@ -42,19 +42,27 @@ footer{text-align:center;padding:15px;background:#1b1b1b;color:#fff}
 .burger{display:block}
 .about{flex-direction:column}
 }
-/* Prilagodljiv prikaz i citljivost */
-.hero { padding: 24px; background-color: #3b302a; }
-.hero h1, .hero p { background: rgba(27,27,27,.78); padding: 8px 14px; border-radius: 5px; }
-.about img { max-width: 100%; height: auto; }
-.contact { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 24px; }
-.contact h1 { grid-column: 1 / -1; }
-.map { min-width: 0; }
-.cards { grid-template-columns: repeat(2,minmax(0,320px)); }
-@media(max-width: 768px) {
- .hero h1 { font-size: 32px; }
- .about, .menu-page, .contact { padding: 24px; }
- .contact, .cards { grid-template-columns: minmax(0,1fr); }
- .nav { padding: 15px; }
- .menu { z-index: 2; }
+
+/* Dodatak za prikaz na manjim ekranima */
+.about img {
+  max-width: 100%;
+  height: auto;
 }
-@media(prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+.hero h1, .hero p {
+  background-color: #1b1b1b;
+  padding: 10px;
+}
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.contact h1 {
+  grid-column: 1 / 3;
+}
+@media (max-width: 768px) {
+  .hero h1 { font-size: 32px; }
+  .about, .menu-page, .contact { padding: 24px; }
+  .contact { grid-template-columns: 1fr; }
+  .contact h1 { grid-column: 1; }
+}
