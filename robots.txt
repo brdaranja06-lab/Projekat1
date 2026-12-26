@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+Disallow: /asets/img/
 
 Sitemap: https://brdaranja06-lab.github.io/Projekat1/sitemap.xml
